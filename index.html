@@ -7,7 +7,7 @@
   <meta name="description" content="وب‌سایت شخصی غزل، توسعه‌دهنده فرانت‌اند">
   <title>غزل | توسعه‌دهنده وب</title>
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="styles/style.css">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -188,10 +188,10 @@
                 <span>JavaScript</span>
               </div>
 
-              <a href="https://github.com/ghazal-hassanabadi"
-                 target="_blank" rel="noopener noreferrer">
-                مشاهده گیت‌هاب ↗
-              </a>
+           <a href="https://github.com/ghazal-hassanabadi"
+             target="_blank" rel="noopener noreferrer">
+             GitHub ↗
+          </a>
             </div>
           </article>
 
@@ -211,10 +211,16 @@
           گیت‌هاب با من در ارتباط باشی.
         </p>
 
+
         <form class="contact-form">
-          <input type="text" placeholder="نام شما" aria-label="نام شما">
-          <input type="email" placeholder="ایمیل شما" aria-label="ایمیل شما">
-          <textarea rows="5" placeholder="پیام شما" aria-label="پیام شما"></textarea>
+          <label for="name">نام شما</label>
+          <input type="text" id="name" name="name" placeholder="نام شما">
+
+          <label for="email">ایمیل شما</label>
+          <input type="email" id="email" name="email" placeholder="ایمیل شما">
+
+          <label for="message">پیام شما</label>
+          <textarea id="message" name="message" rows="5" placeholder="پیام شما"></textarea>
 
           <button type="button">ارسال پیام</button>
 
@@ -222,6 +228,7 @@
             این فرم در حال حاضر صرفاً نمایشی است و پیام ارسال نمی‌کند.
           </small>
         </form>
+
       </div>
     </section>
 
