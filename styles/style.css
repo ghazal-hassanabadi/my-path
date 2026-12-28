@@ -52,13 +52,16 @@ a {
 }
 
 .logo {
-  font-size: 30px;
+  font-family: 'Vazirmatn', sans-serif;
+  font-size: 1.7rem;
   font-weight: 800;
-  direction: ltr;
+  color: #252a35;
+  text-decoration: none;
+  letter-spacing: -1px;
 }
 
 .logo span {
-  color: var(--blue);
+  color: #5269a8;
 }
 
 nav {
@@ -457,6 +460,14 @@ nav a:hover {
 .footer-content > a:last-child {
   font-size: 12px;
   color: #c5c8cf;
+}
+
+.footer .logo {
+  color: #ffffff;
+}
+
+.footer .logo span {
+  color: #8da4e8;
 }
 
 /* Responsive */
